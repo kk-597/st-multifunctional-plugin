@@ -1,0 +1,15 @@
+{
+  "display_name": "小剧场库",
+  "name": "tth-theater",
+  "id": "tth-theater",
+  "version": "1.0.0",
+  "type": "extension",
+  "loading_order": 20,
+  "requires": [],
+  "optional": [],
+  "js": "index.js",
+  "css": "style.css",
+  "author": "TTH",
+  "homePage": "",
+  "description": "全局共享的小剧场库：导入、管理、多标签筛选、搜索排序、随机抽取、一键填入输入栏（不发送）、快捷短语与整套 JSON 备份还原。"
+}
