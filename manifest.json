@@ -1,0 +1,15 @@
+{
+  "display_name": "酒馆小应用集合 (TTH)",
+  "name": "tth-hub",
+  "id": "tth-hub",
+  "version": "1.0.0",
+  "type": "extension",
+  "loading_order": 20,
+  "requires": [],
+  "optional": [],
+  "js": "index.js",
+  "css": "style.css",
+  "author": "TTH",
+  "homePage": "",
+  "description": "统一入口、统一存储命名空间与统一备份容器的酒馆小应用集合壳，内置「小剧场库」与「聊天纪念册」，支持平滑扩展更多独立小应用。"
+}
